@@ -180,6 +180,7 @@ loss: BCEDiceLoss
 stage1: {config.stage1}
 stage2: {config.stage2}
 prox_mu: {prox_mu:.10f}
+seed: {int(config.seed)}
 """
 
     config_file = os.path.join(models_dir, f"config_{config.target}.yml")

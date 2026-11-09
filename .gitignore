@@ -2,6 +2,7 @@
 data/
 runtime/
 runtime_pilot*/
+runtime_kltn/
 checkpoints/
 shared/
 *.pth

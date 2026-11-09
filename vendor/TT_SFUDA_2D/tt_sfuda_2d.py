@@ -312,6 +312,15 @@ def main():
     if isinstance(config, dict):
         config = {str(key).lstrip('\ufeff'): value for key, value in config.items()}
 
+    # Reproducibility (KLTN): seed everything when the federated runner passes a seed.
+    if config.get('seed') is not None:
+        import random as _random
+        import numpy as _np
+        _random.seed(int(config['seed']))
+        _np.random.seed(int(config['seed']))
+        torch.manual_seed(int(config['seed']))
+        torch.cuda.manual_seed_all(int(config['seed']))
+
     train_img_ids = glob(os.path.join('inputs', 'inputs', args.target, 'train','images', '*' + config['img_ext']))
     train_img_ids = [os.path.splitext(os.path.basename(p))[0] for p in train_img_ids]
 

@@ -75,6 +75,9 @@ class ClientConfig:
     guard_tau: float = 0.0
     guard_n_images: int = 60
 
+    # Reproducibility: seed passed to the TT-SFUDA subprocess (python/numpy/torch)
+    seed: int = 0
+
     # Advanced
     vendor_dir: str = "vendor"
     workspace_root: str = ""
