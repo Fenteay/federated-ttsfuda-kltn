@@ -1,0 +1,37 @@
+# Shenzhen Client Config for Docker Container
+client_id: shenzhen-001
+target: shenzhen
+train_enabled: true
+aggregation_weight: 0.34
+
+# Paths relative to /workspace inside container
+train_images: /workspace/data/train/images
+train_masks: /workspace/data/train/masks
+test_images: /workspace/data/test/images
+test_masks: /workspace/data/test/masks
+
+source_checkpoint: /workspace/checkpoints/shenzhen_unet_model.pth
+output_dir: /workspace/runtime/fedprox   # separate from baseline FedAvg results in runtime/<target>/<target>
+
+# FedBN: BatchNorm stays local; round-1 BN comes from the same model the server starts from
+fed_bn: true
+fedbn_init_checkpoint: /workspace/checkpoints/round3_global_model.pth
+
+# TT-SFUDA hyperparameters
+num_epochs: 20
+batch_size: 4
+lr: 0.00002   # reduced (was 0.0001): local self-training was dropping Shenzhen Dice
+weight_decay: 0.0001
+stage1: 0     # Shenzhen is the labelled source domain: eval-only, no local adaptation (was 15)
+stage2: 0     # (was 15)
+num_classes: 1
+arch_num_classes: 1
+
+# GPU
+gpu_lock_path: /workspace/gpu_lock/ttsfuda.lock
+evaluation_device: cuda
+num_workers: 2
+
+# Advanced
+vendor_dir: vendor
+workspace_root: /workspace

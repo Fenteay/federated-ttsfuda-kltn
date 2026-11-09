@@ -1,0 +1,39 @@
+# Flower Client Configuration - Montgomery Target
+
+# Identity
+client_id: "montgomery-001"
+target: "montgomery"
+
+# Training
+train_enabled: true
+aggregation_weight: 0.33
+
+# Data paths (absolute or relative to project root)
+train_images: "data/montgomery/train/images"
+train_masks: "data/montgomery/train/masks"
+test_images: "data/montgomery/test/images"
+test_masks: "data/montgomery/test/masks"
+
+# Model checkpoint
+source_checkpoint: "checkpoints/shenzhen_unet_model.pth"
+output_dir: "runtime_pilot"
+
+# TT-SFUDA hyperparameters
+num_epochs: 20
+batch_size: 4
+lr: 0.0001
+weight_decay: 0.0001
+stage1: 3
+stage2: 3
+
+# GPU configuration
+gpu_lock_path: "shared/gpu_lock/ttsfuda.lock"
+evaluation_device: "cuda"
+num_workers: 0
+
+# Advanced
+vendor_dir: "vendor"
+workspace_root: ""
+
+# Architecture
+arch_num_classes: 1

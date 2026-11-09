@@ -1,0 +1,34 @@
+# Data (datasets, 3.6 GB) and run artefacts
+data/
+runtime/
+runtime_pilot*/
+checkpoints/
+shared/
+*.pth
+*.pt
+*.ckpt
+
+# Reports / thesis documents (kept local)
+outputs/
+*.docx
+*.doc
+*.pdf
+*.pptx
+build_baocao*.py
+build_decuong*.py
+build_kltn*.py
+
+# Logs
+*.log
+*.out.log
+mem_monitor.log
+
+# Python / env
+__pycache__/
+*.pyc
+.venv/
+.env
+*.egg-info/
+
+# Machine-local
+.claude/settings.local.json

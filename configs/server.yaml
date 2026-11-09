@@ -1,0 +1,31 @@
+# Flower Server Configuration for Federated Lung TT-SFUDA
+
+# Federation parameters
+num_rounds: 2                          # guard_src resumed from the round-1 aggregate: this process's rounds 1-2 = experiment rounds 2-3
+num_clients_per_round: 3               # Clients participating each round
+min_available_clients: 3               # Minimum clients required to start
+
+# Aggregation strategy
+aggregation_method: "fedavg"           # "fedavg" or "fedprox"
+proximal_mu: 0.0                       # FedProx weight (only used when aggregation_method is fedprox)
+aggregation_weights:                   # Weight for each client
+  - 0.33                               # JSRT
+  - 0.33                               # Montgomery
+  - 0.34                               # Shenzhen
+
+# Strategy parameters
+fraction_fit: 1.0                      # Fraction of clients to train each round (1.0 = all)
+fed_bn: false                          # FedBN: BatchNorm layers are not aggregated (must match clients' fed_bn)
+
+# Model checkpoint
+model_checkpoint: "checkpoints/guard_src_round1_global_model.pth"  # aggregate after round 1 of the guard_src run (resume point)
+
+# Output directory
+output_dir: "runtime/server"
+
+# Timeout
+timeout_seconds: 64800                 # 18 hours per round (measured Shenzhen alone >4h; wide margin for serialized 3-client round)
+
+# Evaluation
+eval_device: "cpu"                     # Evaluation device (cpu to save VRAM)
+eval_batch_size: 1

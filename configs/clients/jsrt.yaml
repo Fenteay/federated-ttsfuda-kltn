@@ -1,0 +1,39 @@
+# Flower Client Configuration - JSRT Target
+
+# Identity
+client_id: "jsrt-001"
+target: "jsrt"
+
+# Training
+train_enabled: true
+aggregation_weight: 0.33
+
+# Data paths (absolute or relative to project root)
+train_images: "data/jsrt/train/images"
+train_masks: "data/jsrt/train/masks"        # Zero masks for unsupervised adaptation
+test_images: "data/jsrt/test/images"
+test_masks: "data/jsrt/test/masks"          # Ground truth for evaluation
+
+# Model checkpoint
+source_checkpoint: "checkpoints/shenzhen_unet_model.pth"
+output_dir: "runtime"
+
+# TT-SFUDA hyperparameters
+num_epochs: 20
+batch_size: 4
+lr: 0.0001
+weight_decay: 0.0001
+stage1: 15                               # Epochs for pseudo-labeling stage
+stage2: 15                               # Epochs for teacher-student stage
+
+# GPU configuration
+gpu_lock_path: "shared/gpu_lock/ttsfuda.lock"
+evaluation_device: "cuda"
+num_workers: 2
+
+# Advanced
+vendor_dir: "vendor"
+workspace_root: ""                       # Leave empty (will be set at runtime)
+
+# Architecture
+arch_num_classes: 1

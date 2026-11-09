@@ -1,0 +1,2 @@
+[tool.flwr.app]
+clientapp = "fedttsfuda.client_app:app"

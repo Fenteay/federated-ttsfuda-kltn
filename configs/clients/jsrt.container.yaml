@@ -1,0 +1,39 @@
+# JSRT Client Config for Docker Container
+client_id: jsrt-001
+target: jsrt
+train_enabled: true
+aggregation_weight: 0.33
+
+# Paths relative to /workspace inside container
+train_images: /workspace/data/train/images
+train_masks: /workspace/data/train/masks
+test_images: /workspace/data/test/images
+test_masks: /workspace/data/test/masks
+
+source_checkpoint: /workspace/checkpoints/shenzhen_unet_model.pth
+output_dir: /workspace/runtime/guard_src_r2   # separate from baseline FedAvg results in runtime/<target>/<target>
+
+# Plain FedAvg (BatchNorm aggregated) plus the label-free guard
+fed_bn: false
+guard: true          # reject the adapted model if top2_ratio on unlabeled images drops
+guard_tau: 0.0       # fixed in advance from the offline analysis, not tuned on this run
+guard_n_images: 60
+
+# TT-SFUDA hyperparameters
+num_epochs: 20
+batch_size: 4
+lr: 0.0001
+weight_decay: 0.0001
+stage1: 15
+stage2: 15
+num_classes: 1
+arch_num_classes: 1
+
+# GPU
+gpu_lock_path: /workspace/gpu_lock/ttsfuda.lock
+evaluation_device: cuda
+num_workers: 2
+
+# Advanced
+vendor_dir: vendor
+workspace_root: /workspace

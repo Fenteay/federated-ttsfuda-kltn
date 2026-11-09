@@ -1,0 +1,58 @@
+name: federated-lung-ttsfuda
+
+x-client-common: &client-common
+  build:
+    context: .
+    dockerfile: docker/client.Dockerfile
+  restart: "on-failure:5"
+  extra_hosts: ["host.docker.internal:host-gateway"]
+  environment:
+    PYTHONUNBUFFERED: "1"
+    CUDA_VISIBLE_DEVICES: "0"
+  shm_size: "2gb"
+  mem_limit: "9g"
+  cpus: 3.0
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: 1
+            capabilities: [gpu]
+
+services:
+  # Client 1: JSRT
+  client-jsrt:
+    <<: *client-common
+    command: ["--client-id", "jsrt-001", "--server-address", "host.docker.internal:8080", "--config", "/workspace/config/client.yaml"]
+    volumes:
+      - ./vendor/TT_SFUDA_2D:/workspace/vendor/TT_SFUDA_2D:ro
+      - ./checkpoints:/workspace/checkpoints:ro
+      - ./shared/gpu_lock:/workspace/gpu_lock
+      - ./configs/clients/jsrt.container.yaml:/workspace/config/client.yaml:ro
+      - ./data/jsrt:/workspace/data
+      - ./runtime/jsrt:/workspace/runtime
+
+  # Client 2: Montgomery
+  client-montgomery:
+    <<: *client-common
+    command: ["--client-id", "montgomery-001", "--server-address", "host.docker.internal:8080", "--config", "/workspace/config/client.yaml"]
+    volumes:
+      - ./vendor/TT_SFUDA_2D:/workspace/vendor/TT_SFUDA_2D:ro
+      - ./checkpoints:/workspace/checkpoints:ro
+      - ./shared/gpu_lock:/workspace/gpu_lock
+      - ./configs/clients/montgomery.container.yaml:/workspace/config/client.yaml:ro
+      - ./data/montgomery:/workspace/data
+      - ./runtime/montgomery:/workspace/runtime
+
+  # Client 3: Shenzhen
+  client-shenzhen:
+    <<: *client-common
+    command: ["--client-id", "shenzhen-001", "--server-address", "host.docker.internal:8080", "--config", "/workspace/config/client.yaml"]
+    volumes:
+      - ./vendor/TT_SFUDA_2D:/workspace/vendor/TT_SFUDA_2D:ro
+      - ./checkpoints:/workspace/checkpoints:ro
+      - ./shared/gpu_lock:/workspace/gpu_lock
+      - ./configs/clients/shenzhen.container.yaml:/workspace/config/client.yaml:ro
+      - ./data/shenzhen:/workspace/data
+      - ./runtime/shenzhen:/workspace/runtime

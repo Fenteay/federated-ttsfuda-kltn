@@ -1,0 +1,39 @@
+# Flower Client Configuration - Shenzhen (Evaluation-Only or Source-Domain)
+
+# Identity
+client_id: "shenzhen-001"
+target: "shenzhen"
+
+# Training (set to false for evaluation-only setup)
+train_enabled: true
+aggregation_weight: 0.34                # Can set to 0 for eval-only
+
+# Data paths
+train_images: "data/shenzhen/train/images"
+train_masks: "data/shenzhen/train/masks"
+test_images: "data/shenzhen/test/images"
+test_masks: "data/shenzhen/test/masks"
+
+# Model checkpoint
+source_checkpoint: "checkpoints/shenzhen_unet_model.pth"
+output_dir: "runtime"
+
+# TT-SFUDA hyperparameters
+num_epochs: 20
+batch_size: 4
+lr: 0.0001
+weight_decay: 0.0001
+stage1: 15
+stage2: 15
+
+# GPU configuration
+gpu_lock_path: "shared/gpu_lock/ttsfuda.lock"
+evaluation_device: "cuda"
+num_workers: 2
+
+# Advanced
+vendor_dir: "vendor"
+workspace_root: ""
+
+# Architecture
+arch_num_classes: 1
