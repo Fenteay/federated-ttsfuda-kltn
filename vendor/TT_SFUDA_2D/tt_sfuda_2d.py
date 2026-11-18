@@ -320,6 +320,8 @@ def main():
         _np.random.seed(int(config['seed']))
         torch.manual_seed(int(config['seed']))
         torch.cuda.manual_seed_all(int(config['seed']))
+        cudnn.benchmark = False
+        cudnn.deterministic = True
 
     train_img_ids = glob(os.path.join('inputs', 'inputs', args.target, 'train','images', '*' + config['img_ext']))
     train_img_ids = [os.path.splitext(os.path.basename(p))[0] for p in train_img_ids]

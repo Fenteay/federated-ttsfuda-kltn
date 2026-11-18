@@ -42,6 +42,8 @@ def set_seed(seed):
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.benchmark = False
+    torch.backends.cudnn.deterministic = True
 
 
 def cpu_state(model):
@@ -70,6 +72,18 @@ def eval_state(model, state, device):
         return {d: fl_evaluation.evaluate_domain(model, d, device) for d in EVAL_DOMAINS}
     finally:
         free_gpu(model)
+
+
+class Paused(SystemExit):
+    pass
+
+
+def check_pause(out_root, where):
+    """Graceful pause: `scripts/pause_kltn.ps1` creates <output_root>/PAUSE; we stop at the next safe point
+    (before a client's TT-SFUDA run / before a round). Everything finished so far is already on disk."""
+    if os.path.exists(os.path.join(out_root, "PAUSE")):
+        log.warning(f"PAUSE file found -> stopping before {where}. Re-run the same command to resume.")
+        raise Paused(3)
 
 
 def main():
@@ -114,6 +128,7 @@ def main():
 
     meta = dict(method=a.method, seed=a.seed, rho0=a.rho0, rho_min=a.rho_min, n=n)
     for rnd in range(len(history) + 1, a.rounds + 1):
+        check_pause(a.output_root, f"round {rnd}")
         log.info(f"{a.method} seed={a.seed} round {rnd}/{a.rounds}")
         theta_t = cpu_state(glob_model)
         incoming_top2 = {c.target: top2_on_gpu(glob_model, guard_imgs[c.target], a.device) for c in cfgs}
@@ -126,6 +141,7 @@ def main():
                 model = load_checkpoint(new_unet(), ck, device="cpu")
                 m = json.load(open(mj, encoding="utf-8"))
             else:
+                check_pause(a.output_root, f"{c.target} round {rnd}")
                 free_gpu(glob_model)
                 res = run_tt_sfuda_federated(global_model=glob_model, config=c, round_num=rnd,
                                              max_train_steps=0, device=a.device)

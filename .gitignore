@@ -33,3 +33,5 @@ __pycache__/
 
 # Machine-local
 .claude/settings.local.json
+runtime_kltn*/
+runtime_kltn_v2*
