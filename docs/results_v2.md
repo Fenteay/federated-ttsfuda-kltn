@@ -1,6 +1,6 @@
-# Kết quả KLTN v2 (2 client JSRT + Montgomery, 5 vòng, seed tất định)
+# Kết quả KLTN v2 — bộ so sánh 5 vòng và cập nhật H1 15 vòng
 
-Điểm (Dice × 100) = mean ± nửa độ rộng CI95 (t, n−1). E0=73.2, E6=94.5 (1 seed). Test set 50/28 ảnh; CI chỉ phản ánh phương sai giữa seed.
+Các bảng E1/E2/E4/E5 dưới đây là bộ so sánh ban đầu (2 client JSRT + Montgomery, 5 vòng, 5 seed). Điểm Dice × 100 = mean ± nửa độ rộng CI95 (t, n−1). E0=73.2, E6=94.5 (1 seed). Test set 50/28 ảnh; CI chỉ phản ánh phương sai giữa seed. H1 đã được mở rộng riêng cho E2 đến 15 vòng × 10 seed; xem phần cuối.
 
 | Cấu hình | n seed | Dice TB V5 | Dice thấp nhất V5 | Chênh JSRT–Mont | Shenzhen V5 | F = E0−Shenzhen | G | κ TB | client bị loại |
 |---|---|---|---|---|---|---|---|---|---|
@@ -35,3 +35,29 @@
 ## H3
 
 - E5 − E2 = +0.3, E5 − E4 = -2.8 điểm (H3 cần ≥ +2 so với cả hai) và G(E5) = 0.57 (cần ≥0,7)
+
+## H1 mở rộng — E2 FedAvg, 15 vòng, 10 seed (cập nhật 2026-12-01)
+
+Chỉ E2 được mở rộng trong đợt này; không gộp kết quả 15 vòng vào bảng so sánh E1/E2/E4/E5 5 vòng phía trên.
+
+- Kết quả: đủ **15/15 vòng cho từng seed 0–9** (150/150 vòng).
+- Kết cục chính: với mỗi seed, `max(mean_target rounds 1..15) − mean_target round 15`.
+- Trung bình đỉnh: 90.20; Dice V15: 78.49; mức giảm: **11.70 ± 7.79 điểm** (mean ± SD giữa seed).
+- KTC 95% t-based trên 10 mức giảm ghép theo seed (df=9): **[6.13, 17.27] điểm**.
+- Phân tích nhạy cảm V1−V15: **11.66 điểm**, KTC 95% **[6.08, 17.25]**.
+- Theo ngưỡng H1 vận hành (mức giảm ≥2 điểm, CI95 loại 0), **H1 được ủng hộ cho E2 trong cấu hình này**. Không thể suy ra FedAvg gây giảm so với local adaptation vì E1 chưa có đối chứng matched 15 vòng.
+
+| Seed | Vòng đỉnh | Dice đỉnh | Dice V15 | Giảm (điểm) |
+|---:|---:|---:|---:|---:|
+| 0 | 1 | 90.96 | 86.89 | 4.07 |
+| 1 | 2 | 90.34 | 85.14 | 5.20 |
+| 2 | 1 | 89.75 | 66.06 | 23.69 |
+| 3 | 2 | 89.91 | 80.52 | 9.40 |
+| 4 | 1 | 88.86 | 67.65 | 21.21 |
+| 5 | 1 | 90.79 | 76.68 | 14.11 |
+| 6 | 1 | 89.91 | 84.80 | 5.11 |
+| 7 | 1 | 90.12 | 81.28 | 8.84 |
+| 8 | 1 | 90.66 | 69.41 | 21.26 |
+| 9 | 2 | 90.68 | 86.52 | 4.15 |
+
+CI là bất định giữa seed; chưa phản ánh bất định lấy mẫu bệnh nhân. Đỉnh được chọn trong 15 vòng nên có thể lạc quan; V1−V15 cho cùng kết luận định tính. Kết quả và các giới hạn được giải thích trong `docs/bao_cao_tien_do_lan_2.md`.

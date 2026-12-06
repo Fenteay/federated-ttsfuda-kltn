@@ -1,0 +1,331 @@
+[ WARN:0@2.014] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN001.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.026] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN005.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.034] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN015.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.039] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN020.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.047] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN021.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.053] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN025.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.058] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN028.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.063] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN032.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.069] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN033.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.074] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN034.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.080] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN047.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.086] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN048.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.092] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN049.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.097] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN066.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.103] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN070.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.109] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN075.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.114] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN076.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.120] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN081.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.126] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN082.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.131] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN084.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.135] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN086.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.141] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN094.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.146] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN099.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.151] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN101.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.156] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN102.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.161] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN103.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.166] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN105.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.172] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN106.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.178] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN107.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.184] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN114.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.189] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN116.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.196] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN123.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.200] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN127.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.206] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN128.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.211] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN133.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.217] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN137.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.222] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN139.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.228] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN141.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.234] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN148.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.238] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN150.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.246] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCLN154.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.253] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN003.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.259] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN006.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.263] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN007.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.268] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN011.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.273] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN015.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.279] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN018.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.284] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN019.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.289] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN021.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.294] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN023.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.300] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN032.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.305] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN038.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.310] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN039.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.316] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN043.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.321] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN045.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.326] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN062.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.332] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN072.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.338] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN081.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.343] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN087.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.350] global loadsave.cpp:278 cv::findDecoder imread_('data/jsrt/train/images\0\JPCNN089.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.393] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0001_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.403] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0002_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.416] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0006_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.425] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0015_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.432] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0019_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.440] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0021_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.447] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0023_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.454] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0024_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.459] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0027_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.463] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0028_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.468] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0031_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.473] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0035_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.479] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0045_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.483] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0046_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.488] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0053_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.494] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0054_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.501] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0059_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.506] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0060_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.512] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0063_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.517] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0068_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.522] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0069_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.527] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0070_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.531] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0074_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.537] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0080_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.542] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0081_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.546] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0086_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.550] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0089_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.557] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0090_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.563] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0095_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.568] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0097_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.575] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0100_0.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.580] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0104_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.585] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0108_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.590] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0113_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.596] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0126_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.601] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0140_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.607] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0141_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.613] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0142_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.618] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0144_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.622] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0170_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.627] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0182_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.633] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0188_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.640] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0194_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.646] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0196_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.651] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0213_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.656] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0218_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.662] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0223_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.667] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0228_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.673] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0254_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.680] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0266_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.685] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0294_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.690] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0309_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.696] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0311_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.701] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0334_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.707] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0338_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.713] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0350_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.719] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0352_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.725] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0367_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.730] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0387_1.png'): can't open/read file: check file path/integrity
+[ WARN:0@2.735] global loadsave.cpp:278 cv::findDecoder imread_('data/montgomery/train/images\0\MCUCXR_0390_1.png'): can't open/read file: check file path/integrity
+2026-11-18 21:23:58,208 [INFO] soft seed=0 round 1/5
+2026-11-18 21:24:02,949 [INFO] ======================================================================
+2026-11-18 21:24:02,950 [INFO] Starting TT-SFUDA adaptation (Round 1)
+2026-11-18 21:24:02,950 [INFO]   Target: jsrt
+2026-11-18 21:24:02,950 [INFO]   Client ID: jsrt-001
+2026-11-18 21:24:02,951 [INFO] ======================================================================
+2026-11-18 21:24:02,951 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001
+2026-11-18 21:24:02,964 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\TT_SFUDA_2D
+2026-11-18 21:24:04,084 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\jsrt -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\TT_SFUDA_2D\inputs\inputs\jsrt (symlink unavailable)
+2026-11-18 21:24:04,086 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\TT_SFUDA_2D\models\fl_global\config_jsrt.yml
+2026-11-18 21:24:04,086 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\incoming_global_full.pth
+2026-11-18 21:24:04,087 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\adapted_student.pth
+2026-11-18 21:24:04,119 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\incoming_global_full.pth
+2026-11-18 21:24:04,119 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 21:24:04,120 [INFO] GPU lock acquired after 0.0s
+2026-11-18 21:24:04,120 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\TT_SFUDA_2D
+2026-11-18 21:24:04,122 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target jsrt --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\adapted_student.pth
+2026-11-18 21:41:07,282 [INFO] Parsed Dice score: 0.9376
+2026-11-18 21:41:07,283 [INFO] Parsed source Dice score: 0.8430
+2026-11-18 21:41:07,285 [INFO] TT-SFUDA subprocess completed
+2026-11-18 21:41:07,286 [INFO]   Adapted Dice: 0.9376
+2026-11-18 21:41:07,286 [INFO]   Source Dice: 0.8430
+2026-11-18 21:41:07,286 [INFO]   Delta: 0.0946
+2026-11-18 21:41:07,423 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\adapted_student.pth
+2026-11-18 21:41:07,425 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_001\adaptation_metrics.json
+2026-11-18 21:41:07,425 [INFO] ======================================================================
+2026-11-18 21:41:07,425 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 21:41:07,426 [INFO] ======================================================================
+2026-11-18 21:41:07,426 [INFO] GPU lock released
+2026-11-18 21:41:09,638 [INFO] jsrt: dice 0.8430->0.9376 top2 0.916->0.992 rho=1.083
+2026-11-18 21:41:09,641 [INFO] ======================================================================
+2026-11-18 21:41:09,641 [INFO] Starting TT-SFUDA adaptation (Round 1)
+2026-11-18 21:41:09,642 [INFO]   Target: montgomery
+2026-11-18 21:41:09,642 [INFO]   Client ID: montgomery-001
+2026-11-18 21:41:09,643 [INFO] ======================================================================
+2026-11-18 21:41:09,643 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001
+2026-11-18 21:41:09,660 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\TT_SFUDA_2D
+2026-11-18 21:41:10,285 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\montgomery -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\TT_SFUDA_2D\inputs\inputs\montgomery (symlink unavailable)
+2026-11-18 21:41:10,290 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\TT_SFUDA_2D\models\fl_global\config_montgomery.yml
+2026-11-18 21:41:10,290 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\incoming_global_full.pth
+2026-11-18 21:41:10,290 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\adapted_student.pth
+2026-11-18 21:41:10,325 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\incoming_global_full.pth
+2026-11-18 21:41:10,327 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 21:41:10,327 [INFO] GPU lock acquired after 0.0s
+2026-11-18 21:41:10,328 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\TT_SFUDA_2D
+2026-11-18 21:41:10,328 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target montgomery --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\adapted_student.pth
+2026-11-18 21:50:44,813 [INFO] Parsed Dice score: 0.8778
+2026-11-18 21:50:44,817 [INFO] Parsed source Dice score: 0.6212
+2026-11-18 21:50:44,819 [INFO] TT-SFUDA subprocess completed
+2026-11-18 21:50:44,820 [INFO]   Adapted Dice: 0.8778
+2026-11-18 21:50:44,820 [INFO]   Source Dice: 0.6212
+2026-11-18 21:50:44,821 [INFO]   Delta: 0.2566
+2026-11-18 21:50:45,000 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\adapted_student.pth
+2026-11-18 21:50:45,002 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_001\adaptation_metrics.json
+2026-11-18 21:50:45,003 [INFO] ======================================================================
+2026-11-18 21:50:45,003 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 21:50:45,004 [INFO] ======================================================================
+2026-11-18 21:50:45,005 [INFO] GPU lock released
+2026-11-18 21:50:47,238 [INFO] montgomery: dice 0.6212->0.8778 top2 0.820->0.970 rho=1.183
+2026-11-18 21:52:40,751 [INFO] round 1: kappa=1.000 w=[0.642, 0.358] global={'jsrt': 0.9293, 'montgomery': 0.9004, 'shenzhen': 0.8659} mean_target=0.9148
+2026-11-18 21:52:40,752 [INFO] soft seed=0 round 2/5
+2026-11-18 21:52:45,074 [INFO] ======================================================================
+2026-11-18 21:52:45,075 [INFO] Starting TT-SFUDA adaptation (Round 2)
+2026-11-18 21:52:45,075 [INFO]   Target: jsrt
+2026-11-18 21:52:45,076 [INFO]   Client ID: jsrt-001
+2026-11-18 21:52:45,077 [INFO] ======================================================================
+2026-11-18 21:52:45,078 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002
+2026-11-18 21:52:45,092 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\TT_SFUDA_2D
+2026-11-18 21:52:46,457 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\jsrt -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\TT_SFUDA_2D\inputs\inputs\jsrt (symlink unavailable)
+2026-11-18 21:52:46,461 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\TT_SFUDA_2D\models\fl_global\config_jsrt.yml
+2026-11-18 21:52:46,462 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\incoming_global_full.pth
+2026-11-18 21:52:46,462 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\adapted_student.pth
+2026-11-18 21:52:46,511 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\incoming_global_full.pth
+2026-11-18 21:52:46,512 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 21:52:46,513 [INFO] GPU lock acquired after 0.0s
+2026-11-18 21:52:46,513 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\TT_SFUDA_2D
+2026-11-18 21:52:46,513 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target jsrt --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\adapted_student.pth
+2026-11-18 22:09:55,323 [INFO] Parsed Dice score: 0.9214
+2026-11-18 22:09:55,325 [INFO] Parsed source Dice score: 0.9293
+2026-11-18 22:09:55,328 [INFO] TT-SFUDA subprocess completed
+2026-11-18 22:09:55,329 [INFO]   Adapted Dice: 0.9214
+2026-11-18 22:09:55,329 [INFO]   Source Dice: 0.9293
+2026-11-18 22:09:55,330 [INFO]   Delta: -0.0079
+2026-11-18 22:09:55,558 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\adapted_student.pth
+2026-11-18 22:09:55,563 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_002\adaptation_metrics.json
+2026-11-18 22:09:55,564 [INFO] ======================================================================
+2026-11-18 22:09:55,564 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 22:09:55,565 [INFO] ======================================================================
+2026-11-18 22:09:55,566 [INFO] GPU lock released
+2026-11-18 22:09:57,988 [INFO] jsrt: dice 0.9293->0.9214 top2 0.989->0.992 rho=1.003
+2026-11-18 22:09:57,991 [INFO] ======================================================================
+2026-11-18 22:09:57,993 [INFO] Starting TT-SFUDA adaptation (Round 2)
+2026-11-18 22:09:57,994 [INFO]   Target: montgomery
+2026-11-18 22:09:57,994 [INFO]   Client ID: montgomery-001
+2026-11-18 22:09:57,995 [INFO] ======================================================================
+2026-11-18 22:09:57,995 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002
+2026-11-18 22:09:58,013 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\TT_SFUDA_2D
+2026-11-18 22:09:58,896 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\montgomery -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\TT_SFUDA_2D\inputs\inputs\montgomery (symlink unavailable)
+2026-11-18 22:09:58,900 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\TT_SFUDA_2D\models\fl_global\config_montgomery.yml
+2026-11-18 22:09:58,900 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\incoming_global_full.pth
+2026-11-18 22:09:58,901 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\adapted_student.pth
+2026-11-18 22:09:58,961 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\incoming_global_full.pth
+2026-11-18 22:09:58,963 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 22:09:58,964 [INFO] GPU lock acquired after 0.0s
+2026-11-18 22:09:58,964 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\TT_SFUDA_2D
+2026-11-18 22:09:58,965 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target montgomery --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\adapted_student.pth
+2026-11-18 22:19:37,766 [INFO] Parsed Dice score: 0.8997
+2026-11-18 22:19:37,768 [INFO] Parsed source Dice score: 0.9004
+2026-11-18 22:19:37,770 [INFO] TT-SFUDA subprocess completed
+2026-11-18 22:19:37,771 [INFO]   Adapted Dice: 0.8997
+2026-11-18 22:19:37,772 [INFO]   Source Dice: 0.9004
+2026-11-18 22:19:37,772 [INFO]   Delta: -0.0007
+2026-11-18 22:19:37,962 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\adapted_student.pth
+2026-11-18 22:19:37,964 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_002\adaptation_metrics.json
+2026-11-18 22:19:37,965 [INFO] ======================================================================
+2026-11-18 22:19:37,966 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 22:19:37,966 [INFO] ======================================================================
+2026-11-18 22:19:37,966 [INFO] GPU lock released
+2026-11-18 22:19:40,244 [INFO] montgomery: dice 0.9004->0.8997 top2 0.970->0.977 rho=1.008
+2026-11-18 22:21:29,521 [INFO] round 2: kappa=1.000 w=[0.642, 0.358] global={'jsrt': 0.921, 'montgomery': 0.9005, 'shenzhen': 0.7792} mean_target=0.9108
+2026-11-18 22:21:29,522 [INFO] soft seed=0 round 3/5
+2026-11-18 22:21:33,894 [INFO] ======================================================================
+2026-11-18 22:21:33,896 [INFO] Starting TT-SFUDA adaptation (Round 3)
+2026-11-18 22:21:33,896 [INFO]   Target: jsrt
+2026-11-18 22:21:33,897 [INFO]   Client ID: jsrt-001
+2026-11-18 22:21:33,897 [INFO] ======================================================================
+2026-11-18 22:21:33,898 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003
+2026-11-18 22:21:33,911 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\TT_SFUDA_2D
+2026-11-18 22:21:35,295 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\jsrt -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\TT_SFUDA_2D\inputs\inputs\jsrt (symlink unavailable)
+2026-11-18 22:21:35,300 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\TT_SFUDA_2D\models\fl_global\config_jsrt.yml
+2026-11-18 22:21:35,300 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\incoming_global_full.pth
+2026-11-18 22:21:35,300 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\adapted_student.pth
+2026-11-18 22:21:35,354 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\incoming_global_full.pth
+2026-11-18 22:21:35,355 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 22:21:35,356 [INFO] GPU lock acquired after 0.0s
+2026-11-18 22:21:35,356 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\TT_SFUDA_2D
+2026-11-18 22:21:35,356 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target jsrt --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\adapted_student.pth
+2026-11-18 22:38:28,466 [INFO] Parsed Dice score: 0.9179
+2026-11-18 22:38:28,467 [INFO] Parsed source Dice score: 0.9210
+2026-11-18 22:38:28,470 [INFO] TT-SFUDA subprocess completed
+2026-11-18 22:38:28,471 [INFO]   Adapted Dice: 0.9179
+2026-11-18 22:38:28,472 [INFO]   Source Dice: 0.9210
+2026-11-18 22:38:28,472 [INFO]   Delta: -0.0031
+2026-11-18 22:38:28,696 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\adapted_student.pth
+2026-11-18 22:38:28,698 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_003\adaptation_metrics.json
+2026-11-18 22:38:28,699 [INFO] ======================================================================
+2026-11-18 22:38:28,699 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 22:38:28,700 [INFO] ======================================================================
+2026-11-18 22:38:28,700 [INFO] GPU lock released
+2026-11-18 22:38:30,991 [INFO] jsrt: dice 0.9210->0.9179 top2 0.991->0.993 rho=1.002
+2026-11-18 22:38:30,993 [INFO] ======================================================================
+2026-11-18 22:38:30,994 [INFO] Starting TT-SFUDA adaptation (Round 3)
+2026-11-18 22:38:30,995 [INFO]   Target: montgomery
+2026-11-18 22:38:30,995 [INFO]   Client ID: montgomery-001
+2026-11-18 22:38:30,995 [INFO] ======================================================================
+2026-11-18 22:38:30,996 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003
+2026-11-18 22:38:31,009 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\TT_SFUDA_2D
+2026-11-18 22:38:31,728 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\montgomery -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\TT_SFUDA_2D\inputs\inputs\montgomery (symlink unavailable)
+2026-11-18 22:38:31,731 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\TT_SFUDA_2D\models\fl_global\config_montgomery.yml
+2026-11-18 22:38:31,732 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\incoming_global_full.pth
+2026-11-18 22:38:31,732 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\adapted_student.pth
+2026-11-18 22:38:31,791 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\incoming_global_full.pth
+2026-11-18 22:38:31,792 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 22:38:31,793 [INFO] GPU lock acquired after 0.0s
+2026-11-18 22:38:31,793 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\TT_SFUDA_2D
+2026-11-18 22:38:31,795 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target montgomery --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\adapted_student.pth
+2026-11-18 22:48:21,047 [INFO] Parsed Dice score: 0.8983
+2026-11-18 22:48:21,048 [INFO] Parsed source Dice score: 0.9005
+2026-11-18 22:48:21,050 [INFO] TT-SFUDA subprocess completed
+2026-11-18 22:48:21,050 [INFO]   Adapted Dice: 0.8983
+2026-11-18 22:48:21,050 [INFO]   Source Dice: 0.9005
+2026-11-18 22:48:21,051 [INFO]   Delta: -0.0022
+2026-11-18 22:48:21,244 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\adapted_student.pth
+2026-11-18 22:48:21,246 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\montgomery\round_003\adaptation_metrics.json
+2026-11-18 22:48:21,246 [INFO] ======================================================================
+2026-11-18 22:48:21,247 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 22:48:21,247 [INFO] ======================================================================
+2026-11-18 22:48:21,248 [INFO] GPU lock released
+2026-11-18 22:48:23,428 [INFO] montgomery: dice 0.9005->0.8983 top2 0.971->0.967 rho=0.996
+2026-11-18 22:50:14,376 [INFO] round 3: kappa=1.000 w=[0.737, 0.263] global={'jsrt': 0.9169, 'montgomery': 0.896, 'shenzhen': 0.7587} mean_target=0.9065
+2026-11-18 22:50:14,377 [INFO] soft seed=0 round 4/5
+2026-11-18 22:50:18,643 [INFO] ======================================================================
+2026-11-18 22:50:18,646 [INFO] Starting TT-SFUDA adaptation (Round 4)
+2026-11-18 22:50:18,647 [INFO]   Target: jsrt
+2026-11-18 22:50:18,647 [INFO]   Client ID: jsrt-001
+2026-11-18 22:50:18,648 [INFO] ======================================================================
+2026-11-18 22:50:18,649 [INFO] Setup round directory: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004
+2026-11-18 22:50:18,662 [INFO] Copied vendor code from E:\Python\.Master\federated_lung_ttsfuda\vendor\TT_SFUDA_2D to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\TT_SFUDA_2D
+2026-11-18 22:50:19,843 [INFO] Copied dataset E:\Python\.Master\federated_lung_ttsfuda\data\jsrt -> E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\TT_SFUDA_2D\inputs\inputs\jsrt (symlink unavailable)
+2026-11-18 22:50:19,847 [INFO] Materialized config: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\TT_SFUDA_2D\models\fl_global\config_jsrt.yml
+2026-11-18 22:50:19,847 [INFO]   Incoming checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\incoming_global_full.pth
+2026-11-18 22:50:19,848 [INFO]   Output checkpoint: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\adapted_student.pth
+2026-11-18 22:50:19,907 [INFO] Saved incoming model: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\incoming_global_full.pth
+2026-11-18 22:50:19,908 [INFO] Acquiring GPU lock (64800s timeout): shared/gpu_lock/ttsfuda.lock
+2026-11-18 22:50:19,908 [INFO] GPU lock acquired after 0.0s
+2026-11-18 22:50:19,909 [INFO] Running TT-SFUDA subprocess from: E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\TT_SFUDA_2D
+2026-11-18 22:50:19,909 [INFO] Command: e:\Python\.venv\Scripts\python.exe E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\TT_SFUDA_2D\tt_sfuda_2d.py --source fl_global --target jsrt --input-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\incoming_global_full.pth --output-checkpoint E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\adapted_student.pth
+2026-11-18 23:07:25,642 [INFO] Parsed Dice score: 0.9020
+2026-11-18 23:07:25,643 [INFO] Parsed source Dice score: 0.9169
+2026-11-18 23:07:25,644 [INFO] TT-SFUDA subprocess completed
+2026-11-18 23:07:25,644 [INFO]   Adapted Dice: 0.9020
+2026-11-18 23:07:25,644 [INFO]   Source Dice: 0.9169
+2026-11-18 23:07:25,645 [INFO]   Delta: -0.0149
+2026-11-18 23:07:25,776 [INFO] Loaded checkpoint from E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\adapted_student.pth
+2026-11-18 23:07:25,777 [INFO] Saved metrics to E:\Python\.Master\federated_lung_ttsfuda\runtime_kltn_v3\soft_seed0\jsrt\round_004\adaptation_metrics.json
+2026-11-18 23:07:25,778 [INFO] ======================================================================
+2026-11-18 23:07:25,778 [INFO] ✅ TT-SFUDA adaptation completed successfully
+2026-11-18 23:07:25,778 [INFO] ======================================================================
+2026-11-18 23:07:25,779 [INFO] GPU lock released
+2026-11-18 23:07:27,992 [INFO] jsrt: dice 0.9169->0.9020 top2 0.993->0.989 rho=0.996
+2026-11-18 23:07:27,994 [WARNING] PAUSE file found -> stopping before montgomery round 4. Re-run the same command to resume.
